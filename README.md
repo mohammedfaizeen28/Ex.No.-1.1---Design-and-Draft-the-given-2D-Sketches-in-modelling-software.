@@ -25,6 +25,8 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 
 6.	After finishing the sketch use finish sketch option to finalize the sketch.
 
+<img width="972" height="807" alt="1 1 op" src="https://github.com/user-attachments/assets/7f37edba-a1c7-4bb6-933b-2aa4daf10b19" />
+
 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
    
 8.	We use the manual option and create the drawings of the model in projection mode to show its dimensions.
@@ -34,11 +36,13 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
-<img width="972" height="807" alt="1 1 op" src="https://github.com/user-attachments/assets/7f37edba-a1c7-4bb6-933b-2aa4daf10b19" />
 
 
+<img width="662" height="698" alt="image" src="https://github.com/user-attachments/assets/a41192c9-c882-4794-acf2-99b906cafdd6" />
 
-<img width="1112" height="782" alt="1 1 drawing" src="https://github.com/user-attachments/assets/13f89be0-3239-4c89-93fd-d304a5926783" />
+
+<img width="1170" height="831" alt="image" src="https://github.com/user-attachments/assets/59b95f89-9324-45d3-9df2-72c5a68b0bcb" />
+
 
 
 ## RESULT
